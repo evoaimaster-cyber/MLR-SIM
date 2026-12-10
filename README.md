@@ -6,11 +6,13 @@ MLR-SIMは、設備立上げ時の手戻りを減らすことを目指して制�
 
 ![MLR-SIMの全体イメージ](assets/mlr-sim-overview.png)
 
-## 新作｜3Dメカと回路で動く仮想自動確認：Blemder+PLCedi-B（自作アプリ）
+## 新作｜操作盤とPLC回路で動かす 3D 装置セル：FreeCAD + MLR-SIM + PLCedi-B（自作アプリ）
 
-Blenderの3Dメカと、自作アプリ「PLCedi-B」の回路・操作盤をつないだ仮想動作確認のデモです。
+FreeCAD（無料）とオリジナルソフト「MLR-SIM」で設計した3Dの装置セルを、自作アプリ「PLCedi-B」の電気回路（ラダー）と操作盤で動かします。装置の動きはすべて回路に従い、3D画面とつながっています。メカ設計・回路設計・操作盤設計はAIが行い、人は指導と改善の指示を出します。設計工数と現地導入工数の削減がねらいです。
 
-▶ [デモ動画 Test-1を見る（MP4）](https://bizai-evo.com/Movi/Blemder_PLCedi-B_Demo_No1.mp4)
+- [詳細説明（PDF）](https://bizai-evo.com/PLCedi-B/MLR-SIM_PLCedi_PR.pdf)
+- [実演動画（MP4）](https://bizai-evo.com/Movi/PLCedi-B_demo.mp4)
+- [note記事](https://note.com/rob_ai_master/n/n49d931a92146)
 
 ## なぜつくるのか
 
